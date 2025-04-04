@@ -10,7 +10,7 @@
 
 ### Mechanics:
 
-
+The player gains money from collecting water and killing the hostile aliens attempting to attack their base. 
 
 ### Target Audience:
 
@@ -34,3 +34,5 @@
 
 
 
+
+## **Flaregate Network:**
